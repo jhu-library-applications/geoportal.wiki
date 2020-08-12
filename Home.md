@@ -7,7 +7,7 @@ This is a preliminary workflow to convert MARC metadata for historic and print m
 
 Manual review and work will still be needed to create complete metadata under this process, but hopefully this workflow will be useful in three aspects:
 * The ability to verify names of creators, publishers, and contributors from MARC metadata.
-* The ability to convert geographic subject headings into hierarchical GeoNames.
+* The ability to convert geographic subject headings into hierarchical [GeoNames](https://www.geonames.org/).
 * A conversion process that automates tasks when possible, but still allows for manual review and editing in a basic spreadsheet.
 
 This workflow mainly relies on MarcEdit and Python scripts. The scripts can be found in this repository. 
