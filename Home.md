@@ -8,13 +8,15 @@ This is a preliminary workflow to convert MARC metadata for historic and print m
 Manual review and work will still be needed to create complete metadata under this process, but hopefully this workflow will be useful in three aspects:
 * The ability to verify names of creators, publishers, and contributors from MARC metadata.
 * The ability to convert geographic subject headings into hierarchical GeoNames.
-* A conversion process that automates tasks when possible, but still allows for manual review and editing in a basic spreadsheet. 
+* A conversion process that automates tasks when possible, but still allows for manual review and editing in a basic spreadsheet.
+
+This workflow mainly relies on MarcEdit and Python scripts. The scripts can be found in this repository. 
 
 There are seven steps to this conversion process:
-1. Batch edit coordinates using MarcEditor
-2. Validate names in the 100 and 700s fields against the Library of Congress Name Authority File using MarcEditor
-3. Convert .mrc batch file to .csv format using Python
-4. Clean up CSV with cleanUpExtractedMarc.py
-5. Preliminarily convert LCNAF headings to GeoNames
+[1. Batch edit coordinates](https://github.com/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)
+[2. Validate names in MARC](https://github.com/mjanowiecki/geoportal/wiki/2.-Validate-names-in-MARC)
+[3. Convert MARC filels to a CSV](https://github.com/mjanowiecki/geoportal/wiki/3.-Convert-MARC-files-to-a-CSV)
+[4. Clean up CSV metadata](https://github.com/mjanowiecki/geoportal/wiki/4.-Clean-up-CSV-metadata)
+[5. Convert LCNAF headings to GeoNames](https://github.com/mjanowiecki/geoportal/wiki/5.-Convert-LCNAF-headings-to-GeoNames)
 6. Manually complete and review records
 7. Convert completed CSV to JSON
