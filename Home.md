@@ -13,10 +13,10 @@ Manual review and work will still be needed to create complete metadata under th
 This workflow mainly relies on MarcEdit and Python scripts. The scripts can be found in this repository. 
 
 There are seven steps to this conversion process:
-[1. Batch edit coordinates](https://github.com/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)
-[2. Validate names in MARC](https://github.com/mjanowiecki/geoportal/wiki/2.-Validate-names-in-MARC)
-[3. Convert MARC filels to a CSV](https://github.com/mjanowiecki/geoportal/wiki/3.-Convert-MARC-files-to-a-CSV)
-[4. Clean up CSV metadata](https://github.com/mjanowiecki/geoportal/wiki/4.-Clean-up-CSV-metadata)
-[5. Convert LCNAF headings to GeoNames](https://github.com/mjanowiecki/geoportal/wiki/5.-Convert-LCNAF-headings-to-GeoNames)
+1. [Batch edit coordinates](https://github.com/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)
+2. [Validate names in MARC](https://github.com/mjanowiecki/geoportal/wiki/2.-Validate-names-in-MARC)
+3. [Convert MARC fields to a CSV](https://github.com/mjanowiecki/geoportal/wiki/3.-Convert-MARC-files-to-a-CSV)
+4. [Clean up CSV metadata](https://github.com/mjanowiecki/geoportal/wiki/4.-Clean-up-CSV-metadata)
+5. [Convert LCNAF headings to GeoNames](https://github.com/mjanowiecki/geoportal/wiki/5.-Convert-LCNAF-headings-to-GeoNames)
 6. Manually complete and review records
 7. Convert completed CSV to JSON
