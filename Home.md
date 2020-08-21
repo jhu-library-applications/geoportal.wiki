@@ -1,7 +1,5 @@
-Welcome to the geoportal wiki!
 
-
-## Workflow: Convert MARC files to Geoportal files
+## Workflow: Convert MARC files to GeoBlacklight Metadata files
 
 This is a preliminary workflow to convert MARC metadata for historic and print maps into JSON metadata according to the [GeoBlacklight 1.0 Metadata Schema](https://github.com/geoblacklight/geoblacklight/blob/master/schema/geoblacklight-schema.md). At this time, this workflow is intended for single maps without parent-child relationships or layer ids. This workflow also does not have an explicit step to convert URLs from MARC metadata into references, since the location of digital images will vary according to local needs. UUID identifiers can be generated for items through this workflow if needed. 
 
