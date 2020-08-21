@@ -4,26 +4,26 @@
 |Bounding Box     |bounding_box   |Transform|         |Extract  |         |         |Complete |Reorder  |
 |Description      |description    |         |         |Extract  |         |         |Review   |         |
 |Format           |format         |         |         |         |         |         |         |         |
-|Geometry Type    |geom_type      |         |         |         |         |         |         |         |
+|Geometry Type    |geom_type      |         |         |Complete |         |         |         |         |
 |Identifier       |N/A            |         |         |         |         |         |         |         |
 |Provenance       |N/A            |         |         |         |         |         |         |         |
-|Rights           |rights         |         |         |         |         |         |         |         |
+|Rights           |rights         |         |         |Complete |         |         |         |         |
 |Schema Version   |N/A            |         |         |         |         |         |         |         |
 |Slug             |layer_slug     |         |         |         |         |         |         |         |
-|Spatial Coverage |spatial        |         |         |         |         |         |         |         |
-|Subject          |subject        |         |         |         |         |         |         |         |  
-|Title            |title          |         |         |         |         |         |         |         |
-|Type             |type           |         |         |         |         |         |         |         |
-|Creator          |creators       |         |         |         |         |         |         |         |
+|Spatial Coverage |spatial        |         |         |Extract  |         |Transform|Review   |         |
+|Subject          |subject        |         |         |         |         |         |Complete |         |  
+|Title            |title          |         |         |Extract  |Clean-up |         |Review   |         |
+|Type             |type           |         |         |         |Complete |         |         |         |
+|Creator          |creators       |         |Validate |Extract  |Clean-up |         |Complete |         |
 |Date Issued      |date_issued    |         |         |         |         |         |         |         |
 |Is Part Of       |isPartOf       |         |         |         |         |         |         |         |
-|Language         |language       |         |         |         |         |         |         |         |
+|Language         |language       |         |         |Extract  |         |         |Review   |         |
 |Layer ID*        |layer_id       |         |         |         |         |         |         |         |
-|Publisher        |publisher      |         |         |         |         |         |         |         |
+|Publisher        |publisher      |         |Validate |Extract  |Clean-up |         |Complete |         |
 |References       |references     |         |         |         |         |         |         |         |
 |Solr Year        |solr_year      |         |         |         |         |         |         |         |
 |Source*          |source         |         |         |         |         |         |         |         |
-|Suppressed       |suppressed     |         |         |         |         |         |         |         |
+|Suppressed       |suppressed     |         |         |         |Complete |         |         |         |
 |Temporal Coverage|temporal       |         |         |         |         |         |         |         |
 
 
