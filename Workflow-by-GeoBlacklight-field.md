@@ -25,22 +25,23 @@
 
 <br>
 
-|Element          |CSV column   |
-|:----------------|:--------------|
-|Bounding Box     |bounding_box   |
-|Description      |description    | 
-|Format           |format         | 
-|Geometry Type    |geom_type      |
-|Rights           |rights         |
-|Spatial Coverage |spatial        |
-|Subject          |subject        |
-|Title            |title          | 
-|Type             |type           | 
-|Creator          |creators       |
-|Date Issued      |date_issued    |
-|Is Part Of       |isPartOf       |
-|Language         |language       |  
-|Publisher        |publisher      | 
-|Solr Year        |solr_year      | 
-|Suppressed       |suppressed     |
-|Temporal Coverage|temporal       |
+|Element|CSV column name|
+|:---|:---|
+|[Bounding<br/>Box](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#bounding-box)|bounding box|
+|[Description](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#description)|description|
+|[Format](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#format)|format|
+|[Geometry<br/>Type](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#geometry-type)|geom_type|
+|[Rights](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#rights)|rights|
+|[Spatial<br/>Coverage](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#spatial-coverage)|spatial|
+|[Subject](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#subject)|subject|
+|[Title](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#title)|title|
+|[Type](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#type)|type           | 
+|[Creator](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#creator)|creators       |
+|[Date Issued](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#date-issued)|date_issued    |
+|[Is Part Of](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#is-part-of)|isPartOf       |
+|[Language](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#language)|language       |
+|[Publisher](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#publisher)|publisher      | 
+|[Solr Year](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#solr-year)|solr_year      |
+|[Suppressed](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#suppressed)|suppressed     |
+|[Temporal<br/>Coverage](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#temporal-coverage)|temporal       |
+
