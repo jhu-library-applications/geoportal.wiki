@@ -1,5 +1,5 @@
 
-|Field name       |URI                  |CSV column name|Step 1   |Step 2   |Step 3   |Step 4   |Step 5   |Step 6   |Step 7   |
+|Field name       |URI                  |CSV column name|[Step 1](https://github.com/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)   |Step 2   |Step 3   |Step 4   |Step 5   |Step 6   |Step 7   |
 |-----------------|---------------------|---------------|---------|---------|---------|---------|---------|---------|---------|
 |Bounding Box     |solr_geom            |bounding_box   |         |         |         |         |         |         |         |
 |Description      |dc_description_s     |description    |         |         |         |         |         |         |         |
@@ -28,5 +28,7 @@
 
 
 *This workflow assumes that there are no parent/child relationships
+
 *This workflow assumes that these are scanned maps and will not have layer ids
+
 *Since references to the digital images will vary across institutions, this step will not be covered in this workflow
