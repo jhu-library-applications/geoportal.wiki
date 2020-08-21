@@ -12,13 +12,13 @@
 |Slug          |               |              |                  |                |               |                 |Done! :sparkles:|
 |Spatial Coverage|             |              |Extract :scissors:|                |Transform :zap:|Review :mag:     |Done! :sparkles:|
 |Subject       |               |              |                  |                |               |Complete :pencil:|Done! :sparkles:|
-|Title         |               |              |Extract :scissors:|Clean-up :broom:|               |Review :mag:     |Done! :sparkles:|
+|Title         |               |              |Extract :scissors:|Clean :broom:   |               |Review :mag:     |Done! :sparkles:|
 |Type          |               |              |                  |Done! :sparkles:|               |                  |         |
-|Creator       |               |Validate :zap:|Extract :scissors:|Clean-up :broom:|               |Complete :pencil:|Done! :sparkles:|
+|Creator       |               |Validate :zap:|Extract :scissors:|Clean :broom:   |               |Complete :pencil:|Done! :sparkles:|
 |Date Issued   |               |              |Extract :scissors:|                |               |Complete :pencil:|Done! :sparkles:|
 |Is Part Of    |               |              |                  |Done! :sparkles:|               |                 |         |
 |Language      |               |              |Extract :scissors:|                |               |Review :mag:     |Done! :sparkles:|
-|Publisher     |               |Validate :zap:|Extract :scissors:|Clean-up :broom:|               |Complete :pencil:|Done! :sparkles:|
+|Publisher     |               |Validate :zap:|Extract :scissors:|Clean :broom:   |               |Complete :pencil:|Done! :sparkles:|
 |Solr Year     |               |              |                  |                |               |Complete :pencil:|Done! :sparkles:|
 |Suppressed    |               |              |                  |Done! :sparkles:|               |                 |         |
 |Temporal Coverage|            |              |Extract :scissors:|                |               |Complete :pencil:|Done! :sparkles:|
