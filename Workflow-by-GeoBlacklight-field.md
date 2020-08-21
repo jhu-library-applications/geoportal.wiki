@@ -1,5 +1,5 @@
 
-|Field name       |URI                  |CSV column name|[Step 1](https://github.com/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)   |Step 2   |Step 3   |Step 4   |Step 5   |Step 6   |Step 7   |
+|Field name       |URI                  |CSV column name|[Step 1](https://github.com/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)   |[Step 2](https://github.com/mjanowiecki/geoportal/wiki/2.-Validate-names-in-MARC)   |Step 3   |Step 4   |Step 5   |Step 6   |Step 7   |
 |-----------------|---------------------|---------------|---------|---------|---------|---------|---------|---------|---------|
 |Bounding Box     |solr_geom            |bounding_box   |         |         |         |         |         |         |         |
 |Description      |dc_description_s     |description    |         |         |         |         |         |         |         |
