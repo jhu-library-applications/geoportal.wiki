@@ -18,5 +18,5 @@ There are seven steps to this conversion process:
 3. [Convert MARC fields to a CSV](https://github.com/mjanowiecki/geoportal/wiki/3.-Convert-MARC-files-to-a-CSV)
 4. [Clean up CSV metadata](https://github.com/mjanowiecki/geoportal/wiki/4.-Clean-up-CSV-metadata)
 5. [Convert LCSH headings to GeoNames](https://github.com/mjanowiecki/geoportal/wiki/5.-Convert-LCSH-headings-to-GeoNames)
-6. Manually complete and review records
+6. [Manually complete and review records](https://github.com/mjanowiecki/geoportal/wiki/6.-Manually-complete-and-review-records)
 7. Convert completed CSV to JSON
