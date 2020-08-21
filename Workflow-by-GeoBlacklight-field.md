@@ -27,12 +27,12 @@
 
 |Element|CSV column name|
 |:---|:---|
-|[Bounding<br/>Box](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#bounding-box)|bounding box|
+|[Bounding Box](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#bounding-box)|bounding box|
 |[Description](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#description)|description|
 |[Format](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#format)|format|
-|[Geometry<br/>Type](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#geometry-type)|geom_type|
+|[Geometry Type](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#geometry-type)|geom_type|
 |[Rights](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#rights)|rights|
-|[Spatial<br/>Coverage](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#spatial-coverage)|spatial|
+|[Spatial Coverage](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#spatial-coverage)|spatial|
 |[Subject](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#subject)|subject|
 |[Title](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#title)|title|
 |[Type](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#type)|type           | 
@@ -43,5 +43,5 @@
 |[Publisher](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#publisher)|publisher      | 
 |[Solr Year](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#solr-year)|solr_year      |
 |[Suppressed](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#suppressed)|suppressed     |
-|[Temporal<br/>Coverage](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#temporal-coverage)|temporal       |
+|[Temporal Coverage](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#temporal-coverage)|temporal       |
 
