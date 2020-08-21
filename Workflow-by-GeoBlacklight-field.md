@@ -6,7 +6,7 @@
 |Format        |               |              |                  |                |               |                 |Done! :sparkles:|
 |Geometry<br/>Type |               |              |                  |Done! :sparkles:|               |                 |         |
 |[Identifier](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#identifier)|||||||Done! :sparkles:|
-|Provenance](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#provenance)|||||||Done! :sparkles:|
+|[Provenance](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#provenance)|||||||Done! :sparkles:|
 |[Rights](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#rights)||||Done! :sparkles:||||
 |Schema<br/>Version|               |              |                  |                |               |                 |Done! :sparkles:|
 |[Slug](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#slug)|||||||Done! :sparkles:|
