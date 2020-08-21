@@ -22,3 +22,7 @@ There are seven steps to this conversion process:
 5. [Convert LCSH headings to GeoNames](https://github.com/mjanowiecki/geoportal/wiki/5.-Convert-LCSH-headings-to-GeoNames)
 6. [Manually complete and review records](https://github.com/mjanowiecki/geoportal/wiki/6.-Manually-complete-and-review-records)
 7. Convert completed CSV to JSON
+
+*** 
+**[Go to next step (1. Batch edit coordinates)](/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)&#8594;**
+***
