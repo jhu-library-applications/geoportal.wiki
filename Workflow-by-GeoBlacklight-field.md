@@ -5,7 +5,7 @@
 |Description   |               |              |Extract :scissors:|                |               |Review :mag:     |Done! :sparkles:|
 |Format        |               |              |                  |                |               |                 |Done! :sparkles:|
 |Geometry<br/>Type |               |              |                  |Done! :sparkles:|               |                 |         |
-|Identifier    |               |              |                  |                |               |                 |Done! :sparkles:|
+|Identifier(/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#identifier)    |               |              |                  |                |               |                 |Done! :sparkles:|
 |Provenance    |               |              |                  |                |               |                 |Done! :sparkles:|
 |Rights        |               |              |                  |Done! :sparkles:|               |                 |         |
 |Schema<br/>Version|               |              |                  |                |               |                 |Done! :sparkles:|
