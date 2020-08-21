@@ -12,7 +12,7 @@ Manual review and work will still be needed to create complete metadata under th
 
 This workflow mainly relies on MarcEdit and Python scripts. The scripts can be found in this repository. This workflow takes a bundle of MARC files and converts the records to CSV for manual editing, while also incorporating steps to normalize data. Once editing to the CSV is completed, the CSV can be converted to JSON files. 
 
-See the [workflow by GeoBlacklight field](/mjanowiecki/geoportal/wiki/Workflow-by-GeoBlacklight-field)
+For details on the workflow for each field, see the workflow by [GeoBlacklight field chart](/mjanowiecki/geoportal/wiki/Workflow-by-GeoBlacklight-field).
 
 There are seven steps to this conversion process:
 1. [Batch edit coordinates](https://github.com/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)
