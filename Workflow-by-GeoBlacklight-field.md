@@ -1,11 +1,11 @@
 
 |Field name       |URI                  |CSV column name|[Step 1](https://github.com/mjanowiecki/geoportal/wiki/1.-Batch-edit-coordinates)   |[Step 2](https://github.com/mjanowiecki/geoportal/wiki/2.-Validate-names-in-MARC)   |[Step 3](https://github.com/mjanowiecki/geoportal/wiki/3.-Convert-MARC-files-to-a-CSV)   |[Step 4](https://github.com/mjanowiecki/geoportal/wiki/4.-Clean-up-CSV-metadata)   |[Step 5](https://github.com/mjanowiecki/geoportal/wiki/5.-Convert-LCSH-headings-to-GeoNames)   |[Step 6](https://github.com/mjanowiecki/geoportal/wiki/6.-Manually-complete-and-review-records)   |Step 7   |
 |-----------------|---------------------|---------------|---------|---------|---------|---------|---------|---------|---------|
-|Bounding Box     |solr_geom            |bounding_box   |         |         |         |         |         |         |         |
-|Description      |dc_description_s     |description    |         |         |         |         |         |         |         |
+|Bounding Box     |solr_geom            |bounding_box   |Transform|         |Extract  |         |         |Complete |Reorder  |
+|Description      |dc_description_s     |description    |         |         |Extract  |         |         |Review   |         |
 |Format           |dc_format_s          |format         |         |         |         |         |         |         |         |
 |Geometry Type    |layer_geom_type_s    |geom_type      |         |         |         |         |         |         |         |
-|Identifier       |dc_identifier_s      |N/A.           |         |         |         |         |         |         |         |
+|Identifier       |dc_identifier_s      |N/A            |         |         |         |         |         |         |         |
 |Provenance       |dct_provenance_s     |N/A            |         |         |         |         |         |         |         |
 |Rights           |dc_rights_s          |rights         |         |         |         |         |         |         |         |
 |Schema Version   |geoblacklight_version|N/A            |         |         |         |         |         |         |         |
