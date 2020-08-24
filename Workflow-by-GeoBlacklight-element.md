@@ -3,7 +3,7 @@
 |:---|:---|:---|:---|:---|:---|:---|:---|
 |[Bounding<br/>Box](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#bounding-box)|Transform :zap:|              |Extract :scissors:|||Complete :pencil:|Reorder :sparkles:|
 |[Description](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#description)|||Extract :scissors:|Clean :broom:|              |Review :mag:|Done! :sparkles:|
-|[Format](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#format)|||||||Done! :sparkles:|
+|[Format](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#format)||||||Complete :pencil:|Done! :sparkles:|
 |[Geometry<br/>Type](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#geometry-type)||||Done! :sparkles:||||
 |[Identifier](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#identifier)|||||||Done! :sparkles:|
 |[Provenance](/geoblacklight/geoblacklight/wiki/GeoBlacklight-1.0-Metadata-Elements#provenance)|||||||Done! :sparkles:|
